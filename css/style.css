@@ -1,0 +1,250 @@
+
+:root {
+    --yellow: #F6E7A8;
+    --lavender: #DCCFF0;
+    --beige: #F2E9DC;
+    --brown: #9A7967;
+    --dark: #594438;
+    --cream: #FFFCF6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 10% 10%, #DCCFF0 0, transparent 30%),
+        radial-gradient(circle at 90% 90%, #F6E7A8 0, transparent 30%),
+        var(--cream);
+
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 15px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.links-container {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    background: rgba(255, 252, 246, 0.85);
+    backdrop-filter: blur(15px);
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    padding: 40px 28px;
+    text-align: center;
+    box-shadow: 0 20px 60px #59443815;
+    overflow: hidden;
+}
+
+.profile-area {
+    position: relative;
+    z-index: 2;
+}
+
+.profile-image-wrapper {
+    width: 135px;
+    height: 135px;
+    padding: 5px;
+    background: linear-gradient(
+        135deg,
+        var(--yellow),
+        var(--lavender),
+        var(--beige)
+    );
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.profile-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--cream);
+}
+
+.profile-area h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.profile-area h1 span {
+    color: var(--brown);
+}
+
+.username {
+    color: var(--brown);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.profile-description {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #806F63;
+    margin-bottom: 30px;
+}
+
+.profile-description i {
+    color: var(--brown);
+}
+
+/* BOTÕES */
+
+.links-area {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.link-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 17px 20px;
+    border-radius: 16px;
+    background: white;
+    color: var(--dark);
+    border: 1px solid #e9dfd4;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all .3s ease;
+}
+
+.link-button span {
+    flex: 1;
+    text-align: center;
+}
+
+.link-button > i:first-child {
+    font-size: 20px;
+}
+
+.link-button > i:last-child {
+    font-size: 16px;
+}
+
+.link-button:hover {
+    background: var(--yellow);
+    color: var(--dark);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #59443815;
+}
+
+.link-button.instagram {
+    background: var(--lavender);
+    border-color: transparent;
+}
+
+/* REDES SOCIAIS */
+
+.social-area {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.social-area a {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: var(--beige);
+    color: var(--brown-dark, #594438);
+    font-size: 19px;
+    transition: .3s;
+}
+
+.social-area a:hover {
+    background: var(--yellow);
+    transform: translateY(-4px);
+}
+
+/* DECORAÇÃO */
+
+.decor {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 0;
+    opacity: .45;
+}
+
+.decor-one {
+    width: 110px;
+    height: 110px;
+    background: var(--lavender);
+    top: -50px;
+    right: -35px;
+}
+
+.decor-two {
+    width: 90px;
+    height: 90px;
+    background: var(--yellow);
+    bottom: 80px;
+    left: -50px;
+}
+
+/* FOOTER */
+
+footer {
+    position: relative;
+    z-index: 2;
+    margin-top: 30px;
+}
+
+footer p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--brown);
+    margin-bottom: 8px;
+}
+
+footer p i {
+    color: #bd897f;
+}
+
+footer small {
+    color: #9a887c;
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .links-container {
+        padding: 35px 20px;
+    }
+
+    .profile-area h1 {
+        font-size: 30px;
+    }
+
+    .profile-image-wrapper {
+        width: 120px;
+        height: 120px;
+    }
+}
