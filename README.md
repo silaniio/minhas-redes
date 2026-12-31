@@ -28,7 +28,7 @@
 
 ## 📌 Sobre o projeto
 
-O **Pelo Meu Olhar** é uma página de links personalizada, desenvolvida para reunir em um único lugar os principais canais de comunicação e apresentação do meu trabalho.
+O **Pelo Meu Olhar** é uma página de links personalizada, desenvolvida para reunir em um único lugar os principais canais de comunicação e apresentação do trabalho de Karlinda.
 
 O projeto possui uma identidade visual delicada, moderna e minimalista, transmitindo criatividade, personalidade e profissionalismo.
 
