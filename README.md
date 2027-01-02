@@ -135,14 +135,6 @@ Exemplo de formato:
 https://wa.me/5581999999999
 ```
 
-**4. E-mail**
-
-Substitua pelo endereço de e-mail desejado:
-
-```html
-mailto:SEUEMAIL@EMAIL.COM
-```
-
 **5. Portfólio**
 
 Configure o caminho de acordo com a localização da pasta:
